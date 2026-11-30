@@ -18,6 +18,10 @@
     fastfetch
     glow # render markdown in the terminal (keybindings cheatsheet)
 
+    # secrets
+    sops # encrypted secrets files (keys in ~/Library/Application Support/sops/age/keys.txt)
+    age
+
     # media
     ffmpeg
     exiftool
