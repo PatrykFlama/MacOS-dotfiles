@@ -13,6 +13,13 @@
 
 start-at-login = true
 
+# Helper apps aren't login items of their own; start them with AeroSpace so they come
+# back after a reboot: SwipeAeroSpace (3-finger swipes), SwiftBar (workspace indicator).
+after-startup-command = [
+  'exec-and-forget open -g -a SwipeAeroSpace',
+  'exec-and-forget open -g -a SwiftBar',
+]
+
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
 
