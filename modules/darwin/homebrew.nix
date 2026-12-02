@@ -38,6 +38,7 @@
       # everyday
       "spotify"
       "discord"
+      "kde-connect" # phone <-> Mac (clipboard, files, notifications)
       #"vlc"
       #"thunderbird"
       #"libreoffice"
