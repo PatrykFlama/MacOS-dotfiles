@@ -49,12 +49,12 @@
       # "kdenlive"
       # "freecad"
       "autodesk-fusion" # Fusion 360
-      # "ultimaker-cura"
+      "ultimaker-cura"
       # "arduino-ide"
       # "raspberry-pi-imager"
       # "anydesk"
       "ollama"
-      # "steam"
+      "steam"
     ];
 
     # Mac App Store apps: requires being signed in to the App Store.
