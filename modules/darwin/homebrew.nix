@@ -53,7 +53,7 @@
       # "arduino-ide"
       # "raspberry-pi-imager"
       # "anydesk"
-      "ollama"
+      "ollama-app"
       "steam"
     ];
 
