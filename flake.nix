@@ -78,8 +78,8 @@
         "MacBook-Pro-Patryk" = mkHost {
           hostname = "MacBook-Pro-Patryk";
           user = "patryk";
-          windowManager = "aerospace"; # or "none"
-          launcher = "raycast"; # or "spotlight"
+          windowManager = "none"; # or "aerospace"
+          launcher = "spotlight"; # or "raycast"
           keyboard = "iso"; # or "ansi"
         };
       };
