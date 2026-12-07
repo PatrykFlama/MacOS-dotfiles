@@ -41,7 +41,7 @@
       "kde-connect" # phone <-> Mac (clipboard, files, notifications)
       #"vlc"
       #"thunderbird"
-      #"libreoffice"
+      "libreoffice"
 
       # "sublime-text"
       # "krita"
