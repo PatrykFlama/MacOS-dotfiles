@@ -32,6 +32,9 @@
     nodejs
     nixfmt
     nixd # nix language server
+
+    # documents
+    texliveFull # LaTeX: pdflatex/xelatex/lualatex, latexmk, every CTAN package
   ];
 
   # Tools with home-manager modules get shell integration for free.
