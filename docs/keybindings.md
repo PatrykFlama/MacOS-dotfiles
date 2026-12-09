@@ -64,6 +64,16 @@ list of workspaces with their apps; click one to switch.
 | 3 fingers ↑ | Workspace overview |
 | 4 fingers ← / → / ↑ | macOS Spaces / Mission Control (rarely useful with AeroSpace) |
 
+## Window manager – none (`windowManager = "none"`, native macOS desktops)
+
+| Key | Action |
+| --- | --- |
+| `⌃←` / `⌃→` | Previous / next desktop (no wrap-around) |
+| `⌥ Tab` / `⌥⇧ Tab` | Next / previous desktop (same as `⌃→` / `⌃←`, left `⌥` only) |
+| `⌥ 1 … 9` | Go to desktop 1 … 9 (either `⌥`; only desktops that exist – add them in Mission Control) |
+| hold title bar + `⌃ N` / `⌃←` / `⌃→` | Take the window along to that desktop |
+| 3 fingers ← / → / ↑ | Previous / next desktop / Mission Control |
+
 ---
 
 ## macOS – system

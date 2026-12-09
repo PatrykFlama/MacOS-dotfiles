@@ -145,7 +145,21 @@ if args.window_manager == "aerospace":
             "to": [{"key_code": k, "modifiers": ["left_control", "left_option"]}],
         } for k in keys],
     })
-elif args.window_manager != "none":
+elif args.window_manager == "none":
+    # Same muscle memory as with AeroSpace: left ⌥Tab / ⌥⇧Tab -> next / previous
+    # desktop (macOS's ⌃→ / ⌃←; stops at the first/last desktop, no wrap-around).
+    rules.append({
+        "description": "Left Option + Tab -> next / previous desktop (Ctrl + arrows)",
+        "manipulators": [
+            {"type": "basic",
+             "from": {"key_code": "tab", "modifiers": {"mandatory": ["left_option"]}},
+             "to": press("right_arrow", ["left_control"])},
+            {"type": "basic",
+             "from": {"key_code": "tab", "modifiers": {"mandatory": ["left_option", "shift"]}},
+             "to": press("left_arrow", ["left_control"])},
+        ],
+    })
+else:
     sys.exit(f"unknown window manager {args.window_manager!r} (add its rules here)")
 
 # --- Write, keeping everything else Karabiner stores. -------------------------------
