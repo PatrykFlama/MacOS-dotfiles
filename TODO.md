@@ -2,6 +2,10 @@
 
 Open ideas and follow-ups for this setup. Maintained together with Claude.
 
+## Reading
+
+- [ ] Check out https://github.com/Tahul/space-rabbit
+
 ## Keyboard
 
 - [ ] **Free up `⌃←` / `⌃→` / `⌃↑` / `⌃↓`.** macOS uses them to switch Spaces and for
