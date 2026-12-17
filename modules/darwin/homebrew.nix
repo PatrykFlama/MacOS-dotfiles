@@ -50,6 +50,7 @@
       # "freecad"
       "autodesk-fusion" # Fusion 360
       "ultimaker-cura"
+      "bambu-studio"
       # "arduino-ide"
       # "raspberry-pi-imager"
       # "anydesk"
